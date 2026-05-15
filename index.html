@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rick's Auto Collision - Repair Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">Rick's Auto Collision</div>
+      <nav aria-label="Tracker views">
+        <button id="hubTab" class="tab active" type="button">Main Hub</button>
+        <button id="boardTab" class="tab" type="button">Shop Board</button>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+        <span class="toggle-thumb"></span>
+        <span class="toggle-text">Light</span>
+      </button>
+    </header>
+
+    <main>
+      <section id="hubView" class="view active-view" aria-label="Main hub"></section>
+
+      <section id="boardView" class="view" aria-label="Shop board">
+        <div class="board-tools">
+          <input id="searchInput" type="search" placeholder="Search RO, vehicle, carrier, tech..." autocomplete="off">
+          <span>Drag to move - Click to manage - Press N to check in</span>
+          <select id="stageFilter" aria-label="Filter by stage"></select>
+          <button id="listToggle" class="secondary" type="button">List View</button>
+          <button id="newVehicleButton" type="button">+ New Check-In</button>
+        </div>
+        <div id="quickFilters" class="quick-filters" aria-label="Quick filters"></div>
+        <div id="boardContent"></div>
+      </section>
+    </main>
+
+    <dialog id="vehicleDialog"></dialog>
+    <dialog id="formDialog"></dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
